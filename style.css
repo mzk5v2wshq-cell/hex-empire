@@ -1,0 +1,27 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f0f1a;
+  color: white;
+  text-align: center;
+}
+
+#app {
+  padding: 20px;
+}
+
+#pull-area {
+  margin-top: 40px;
+  height: 300px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+#bill {
+  background: #1aff64;
+  padding: 20px;
+  border-radius: 12px;
+  font-size: 24px;
+  user-select: none;
+}
